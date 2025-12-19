@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36401.2 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "parserCbRf", "parserCbRf.csproj", "{6CF9F1CC-BF31-4F99-8649-296C3F4A6CF7}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6CF9F1CC-BF31-4F99-8649-296C3F4A6CF7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6CF9F1CC-BF31-4F99-8649-296C3F4A6CF7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6CF9F1CC-BF31-4F99-8649-296C3F4A6CF7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6CF9F1CC-BF31-4F99-8649-296C3F4A6CF7}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {400C1E77-B50B-4298-91B1-1F9CBB66D4EA}
+	EndGlobalSection
+EndGlobal
